@@ -1,0 +1,12 @@
+# Security-focused configuration; version-update PRs disabled.
+# Security updates require the corresponding repository settings to be enabled.
+version: 2
+updates:
+  - package-ecosystem: "pub"
+    directories:
+      - "/Student-Portfolio-Manager"
+      - "/shared_login_p6"
+      - "/travel_planner_p5"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
